@@ -1,0 +1,2658 @@
+{
+  "1": [
+    {
+      "date": "2027-01-05",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-05",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-05",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-12",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-12",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-18",
+      "type": "paper"
+    },
+    {
+      "date": "2027-01-19",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-19",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-19",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-26",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-26",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-02",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-02",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-02",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-09",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-09",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-15",
+      "type": "paper"
+    },
+    {
+      "date": "2027-02-16",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-16",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-16",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-23",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-23",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-02",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-02",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-02",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-09",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-09",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-15",
+      "type": "paper"
+    },
+    {
+      "date": "2027-03-16",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-16",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-16",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-22",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-31",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-31",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-31",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-06",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-06",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-12",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-13",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-13",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-13",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-20",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-20",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-27",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-27",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-27",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-04",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-04",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-10",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-11",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-11",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-11",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-18",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-19",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-25",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-25",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-25",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-01",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-01",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-07",
+      "type": "paper"
+    },
+    {
+      "date": "2027-06-08",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-08",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-15",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-15",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-22",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-22",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-29",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-29",
+      "type": "yellow"
+    }
+  ],
+  "2": [
+    {
+      "date": "2027-01-07",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-07",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-07",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-13",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-13",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-18",
+      "type": "paper"
+    },
+    {
+      "date": "2027-01-20",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-20",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-20",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-27",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-27",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-03",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-03",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-03",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-10",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-10",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-15",
+      "type": "paper"
+    },
+    {
+      "date": "2027-02-17",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-17",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-17",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-24",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-24",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-03",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-03",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-03",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-10",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-10",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-15",
+      "type": "paper"
+    },
+    {
+      "date": "2027-03-17",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-17",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-17",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-23",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-23",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-01",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-01",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-01",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-07",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-07",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-12",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-14",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-14",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-14",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-21",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-21",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-28",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-28",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-28",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-05",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-05",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-10",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-12",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-12",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-12",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-19",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-20",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-26",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-26",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-26",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-02",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-02",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-07",
+      "type": "paper"
+    },
+    {
+      "date": "2027-06-09",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-09",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-09",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-16",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-16",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-23",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-23",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-23",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-30",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-30",
+      "type": "yellow"
+    }
+  ],
+  "3": [
+    {
+      "date": "2027-01-08",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-08",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-14",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-14",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-21",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-21",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-21",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-25",
+      "type": "paper"
+    },
+    {
+      "date": "2027-01-28",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-28",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-28",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-04",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-04",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-04",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-11",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-11",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-18",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-18",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-18",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-22",
+      "type": "paper"
+    },
+    {
+      "date": "2027-02-25",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-25",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-04",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-04",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-04",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-11",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-11",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-18",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-18",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-18",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-20",
+      "type": "paper"
+    },
+    {
+      "date": "2027-03-24",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-24",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-02",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-02",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-02",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-08",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-15",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-15",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-15",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-19",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-22",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-29",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-29",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-29",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-07",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-07",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-18",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-20",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-21",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-28",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-28",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-28",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-03",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-03",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-10",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-10",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-10",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-14",
+      "type": "paper"
+    },
+    {
+      "date": "2027-06-17",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-17",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-24",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-24",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-24",
+      "type": "yellow"
+    }
+  ],
+  "4": [
+    {
+      "date": "2027-01-15",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-15",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-22",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-22",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-25",
+      "type": "paper"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-05",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-05",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-05",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-12",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-12",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-19",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-19",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-19",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-22",
+      "type": "paper"
+    },
+    {
+      "date": "2027-02-26",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-26",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-05",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-05",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-05",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-12",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-12",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-19",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-19",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-20",
+      "type": "paper"
+    },
+    {
+      "date": "2027-03-25",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-25",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-03",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-03",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-09",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-09",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-16",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-16",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-19",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-23",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-23",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-30",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-30",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-30",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-08",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-14",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-14",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-18",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-21",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-29",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-29",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-29",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-04",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-04",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-11",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-11",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-11",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-14",
+      "type": "paper"
+    },
+    {
+      "date": "2027-06-18",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-18",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-25",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-25",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-25",
+      "type": "yellow"
+    }
+  ],
+  "5": [
+    {
+      "date": "2027-01-05",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-05",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-12",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-12",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-12",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-19",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-19",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-25",
+      "type": "paper"
+    },
+    {
+      "date": "2027-01-26",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-26",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-02",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-02",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-09",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-09",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-09",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-16",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-16",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-22",
+      "type": "paper"
+    },
+    {
+      "date": "2027-02-23",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-23",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-23",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-02",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-02",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-09",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-09",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-09",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-16",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-16",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-20",
+      "type": "paper"
+    },
+    {
+      "date": "2027-03-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-22",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-22",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-31",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-31",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-06",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-06",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-06",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-13",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-13",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-19",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-20",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-20",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-20",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-27",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-27",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-04",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-04",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-04",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-11",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-11",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-18",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-18",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-19",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-19",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-25",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-25",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-01",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-01",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-01",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-08",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-14",
+      "type": "paper"
+    },
+    {
+      "date": "2027-06-15",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-15",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-15",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-22",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-29",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-29",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-29",
+      "type": "yellow"
+    }
+  ],
+  "6": [
+    {
+      "date": "2027-01-04",
+      "type": "paper"
+    },
+    {
+      "date": "2027-01-07",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-07",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-13",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-13",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-20",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-20",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-26",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-27",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-27",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-01",
+      "type": "paper"
+    },
+    {
+      "date": "2027-02-03",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-03",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-10",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-10",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-10",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-17",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-17",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-24",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-24",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-24",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-01",
+      "type": "paper"
+    },
+    {
+      "date": "2027-03-03",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-03",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-10",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-10",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-10",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-17",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-17",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-23",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-23",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-23",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-30",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-01",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-01",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-07",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-07",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-07",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-14",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-14",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-21",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-21",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-21",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-26",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-28",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-28",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-05",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-05",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-05",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-12",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-12",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-19",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-20",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-20",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-24",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-26",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-26",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-02",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-02",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-02",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-09",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-09",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-16",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-16",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-16",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-21",
+      "type": "paper"
+    },
+    {
+      "date": "2027-06-23",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-23",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-30",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-30",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-30",
+      "type": "yellow"
+    }
+  ],
+  "7": [
+    {
+      "date": "2027-01-04",
+      "type": "paper"
+    },
+    {
+      "date": "2027-01-08",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-13",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-14",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-14",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-14",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-21",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-21",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-27",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-28",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-28",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-01",
+      "type": "paper"
+    },
+    {
+      "date": "2027-02-04",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-04",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-11",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-11",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-11",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-18",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-18",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-25",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-25",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-25",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-01",
+      "type": "paper"
+    },
+    {
+      "date": "2027-03-04",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-04",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-11",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-11",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-11",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-18",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-18",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-24",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-24",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-24",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-30",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-02",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-02",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-08",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-08",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-15",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-15",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-22",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-22",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-26",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-29",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-29",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-07",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-07",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-07",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-20",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-21",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-21",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-24",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-28",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-28",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-03",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-03",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-03",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-10",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-10",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-17",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-17",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-17",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-21",
+      "type": "paper"
+    },
+    {
+      "date": "2027-06-24",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-24",
+      "type": "yellow"
+    }
+  ],
+  "8": [
+    {
+      "date": "2027-01-04",
+      "type": "paper"
+    },
+    {
+      "date": "2027-01-15",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-15",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-15",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-22",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-01",
+      "type": "paper"
+    },
+    {
+      "date": "2027-02-05",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-05",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-12",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-12",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-12",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-19",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-19",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-26",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-26",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-26",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-01",
+      "type": "paper"
+    },
+    {
+      "date": "2027-03-05",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-05",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-12",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-12",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-12",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-19",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-25",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-25",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-25",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-30",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-03",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-09",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-09",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-09",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-16",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-23",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-23",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-23",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-26",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-30",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-30",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-08",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-08",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-14",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-21",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-22",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-24",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-29",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-29",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-04",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-04",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-04",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-11",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-11",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-18",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-18",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-18",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-21",
+      "type": "paper"
+    },
+    {
+      "date": "2027-06-25",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-25",
+      "type": "yellow"
+    }
+  ],
+  "9": [
+    {
+      "date": "2027-01-04",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-11",
+      "type": "paper"
+    },
+    {
+      "date": "2027-01-11",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-15",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-18",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-25",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-01",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-05",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-08",
+      "type": "paper"
+    },
+    {
+      "date": "2027-02-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-12",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-15",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-19",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-22",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-26",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-01",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-05",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-08",
+      "type": "paper"
+    },
+    {
+      "date": "2027-03-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-12",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-15",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-19",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-19",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-25",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-30",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-03",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-05",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-05",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-09",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-12",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-16",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-19",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-23",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-26",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-30",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-03",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-03",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-08",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-10",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-14",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-14",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-24",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-29",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-31",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-31",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-04",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-07",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-11",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-14",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-18",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-21",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-25",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-28",
+      "type": "paper"
+    },
+    {
+      "date": "2027-06-28",
+      "type": "yellow"
+    }
+  ],
+  "10": [
+    {
+      "date": "2027-01-04",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-11",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-11",
+      "type": "paper"
+    },
+    {
+      "date": "2027-01-11",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-11",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-01-18",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-25",
+      "type": "bio"
+    },
+    {
+      "date": "2027-01-25",
+      "type": "rest"
+    },
+    {
+      "date": "2027-01-25",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-01",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-08",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-08",
+      "type": "paper"
+    },
+    {
+      "date": "2027-02-08",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-02-15",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-22",
+      "type": "bio"
+    },
+    {
+      "date": "2027-02-22",
+      "type": "rest"
+    },
+    {
+      "date": "2027-02-22",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-01",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-08",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-08",
+      "type": "paper"
+    },
+    {
+      "date": "2027-03-08",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-08",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-15",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-19",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-03-20",
+      "type": "bio"
+    },
+    {
+      "date": "2027-03-20",
+      "type": "rest"
+    },
+    {
+      "date": "2027-03-30",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-05",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-05",
+      "type": "paper"
+    },
+    {
+      "date": "2027-04-05",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-05",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-12",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-19",
+      "type": "bio"
+    },
+    {
+      "date": "2027-04-19",
+      "type": "rest"
+    },
+    {
+      "date": "2027-04-19",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-04-26",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-03",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-03",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-03",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-03",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-10",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-14",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-05-18",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-18",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-24",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-31",
+      "type": "bio"
+    },
+    {
+      "date": "2027-05-31",
+      "type": "paper"
+    },
+    {
+      "date": "2027-05-31",
+      "type": "rest"
+    },
+    {
+      "date": "2027-05-31",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-07",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-14",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-14",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-14",
+      "type": "yellow"
+    },
+    {
+      "date": "2027-06-21",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-28",
+      "type": "bio"
+    },
+    {
+      "date": "2027-06-28",
+      "type": "paper"
+    },
+    {
+      "date": "2027-06-28",
+      "type": "rest"
+    },
+    {
+      "date": "2027-06-28",
+      "type": "yellow"
+    }
+  ]
+}

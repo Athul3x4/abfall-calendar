@@ -1,1 +1,1 @@
-{"name": "Ottobrunn Müllkalender Zone 10", "short_name": "Müll Zone 10", "start_url": "./index.html", "display": "standalone", "background_color": "#f7fafc", "theme_color": "#14532d", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}
+{"name": "Ottobrunner Abfallkalender", "short_name": "Abfallkalender", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#f5f9f5", "theme_color": "#17613a", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
