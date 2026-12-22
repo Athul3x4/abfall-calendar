@@ -1,0 +1,51 @@
+:root{--bg:#f2f5f2;--card:#fff;--text:#14251b;--muted:#617268;--line:#e3eae4;--brand:#14563a;--brand2:#23815a;
+  --rest:#6b7785;--bio:#a5672a;--paper:#2f6fd0;--yellow:#e0ad00;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1310;--card:#17201b;--text:#e8efe9;--muted:#9bada1;--line:#27342c;--brand2:#2b9469;--rest:#a5b0bd;--bio:#d39655;--paper:#6ea4f4;--yellow:#f2c531}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;font:16px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:var(--text);-webkit-tap-highlight-color:transparent}
+.wrap{max-width:620px;margin:0 auto;padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
+header{background:linear-gradient(150deg,var(--brand2),var(--brand) 70%);color:#fff;padding:calc(env(safe-area-inset-top) + 20px) 0 58px;border-radius:0 0 28px 28px}
+h1{margin:0;font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
+header p{margin:4px 0 16px;opacity:.82;font-size:.9rem}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.controls label{display:grid;gap:4px;font-size:.75rem;opacity:.95;min-width:0}
+select{font:inherit;width:100%;min-height:44px;padding:0 12px;border:1px solid #ffffff40;border-radius:12px;background:#ffffff1f;color:#fff}
+option{color:#14251b;background:#fff}
+main.wrap{margin-top:-40px}
+.card{background:var(--card);border-radius:20px;padding:18px;margin:0 0 14px;box-shadow:0 1px 2px #0000000d,0 8px 24px #0f2e1d14}
+h2{margin:0 0 12px;font-size:1.05rem}
+.hero h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:4px}
+.when{font-size:2rem;font-weight:750;line-height:1.2;letter-spacing:-.02em}
+.date{color:var(--muted);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{--c:var(--rest);display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:99px;font-size:.85rem;font-weight:600;background:color-mix(in srgb,var(--c) 16%,transparent)}
+.chip::before,.dot{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
+.rest{--c:var(--rest)}.bio{--c:var(--bio)}.paper{--c:var(--paper)}.yellow{--c:var(--yellow)}
+.hint{border:1px dashed var(--brand2);font-size:.9rem}
+.month{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.month button{width:44px;height:44px;border:0;border-radius:50%;background:var(--bg);color:var(--text);font-size:1.5rem;line-height:1;cursor:pointer}
+button:disabled{opacity:.3}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));row-gap:4px;text-align:center}
+.dow{color:var(--muted);font-size:.72rem;font-weight:600;padding-bottom:4px}
+.cell{min-height:46px;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:.92rem;font-variant-numeric:tabular-nums}
+.num{width:30px;height:30px;display:grid;place-items:center;border-radius:50%}
+.has .num{background:var(--bg);font-weight:700}
+.today .num{background:var(--brand2);color:#fff}
+.dots{display:flex;gap:3px}
+.dot{display:inline-block;width:6px;height:6px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.row{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row.past{opacity:.45}
+.day{text-align:center;line-height:1.15}
+.day b{display:block;font-size:1.3rem}
+.day small{color:var(--muted);font-size:.72rem}
+.muted{color:var(--muted);font-size:.9rem;margin-top:0}
+.actions{display:grid;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-weight:600;text-decoration:none;text-align:center;cursor:pointer}
+.primary{background:var(--brand2);border-color:var(--brand2);color:#fff}
+#status:empty{display:none}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+footer{color:var(--muted);font-size:.78rem;padding-top:6px;padding-bottom:calc(env(safe-area-inset-bottom) + 24px)}
