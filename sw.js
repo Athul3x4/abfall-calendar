@@ -1,6 +1,6 @@
-const CACHE = 'abfall-aakri-v10';
+const CACHE = 'abfall-aakri-v11';
 const FILES = ['./', './index.html', './style.css', './app.js', './zones.json', './streets.json', './manifest.webmanifest',
-  './icon.svg', './icons/apple-touch-icon.png', './icons/icon-192.png',
+  './icon.svg', './apple-touch-icon.png?v=2', './icons/apple-touch-icon.png', './icons/icon-192.png',
   ...Array.from({length: 10}, (_, i) => `./ics/zone-${i + 1}.ics`)];
 
 self.addEventListener('install', e => e.waitUntil(

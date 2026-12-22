@@ -47,3 +47,4 @@ if __name__ == "__main__":
     os.makedirs("icons", exist_ok=True)
     for size, name in [(180, "apple-touch-icon"), (192, "icon-192"), (512, "icon-512")]:
         icon(size, f"icons/{name}.png")
+    icon(180, "apple-touch-icon.png")  # root copy, where iOS looks by default
