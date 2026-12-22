@@ -17,6 +17,12 @@
 <body>
 <header>
   <div class="wrap">
+    <div class="top">
+      <img src="icons/icon-192.png" alt="" width="40" height="40">
+      <div id="lang" class="lang" role="group" aria-label="Sprache / Language">
+        <button type="button" data-lang="de">DE</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="ml">മല</button>
+      </div>
+    </div>
     <h1 id="title"></h1>
     <p id="sub"></p>
     <div class="street">
@@ -25,12 +31,7 @@
       <div id="results" role="listbox" hidden></div>
       <div id="zoneInfo" aria-live="polite"></div>
     </div>
-    <div class="controls">
-      <label><span id="language"></span>
-        <select id="lang"><option value="de">Deutsch</option><option value="en">English</option><option value="ml">മലയാളം</option></select>
-      </label>
-    </div>
-  </div>
+      </div>
 </header>
 <main class="wrap">
   <section class="card hero" aria-labelledby="nextTitle">
