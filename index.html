@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Abfall">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="style.css">
@@ -17,15 +17,21 @@
 <body>
 <header>
   <div class="wrap">
+    <div class="top">
+      <img src="icons/icon-192.png" alt="" width="40" height="40">
+      <div id="lang" class="lang" role="group" aria-label="Sprache / Language">
+        <button type="button" data-lang="de">DE</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="ml">മല</button>
+      </div>
+    </div>
     <h1 id="title"></h1>
     <p id="sub"></p>
-    <div class="controls">
-      <label><span id="language"></span>
-        <select id="lang"><option value="de">Deutsch</option><option value="en">English</option><option value="ml">മലയാളം</option></select>
-      </label>
-      <label><span id="zoneLabel"></span><select id="zone"></select></label>
+    <div class="street">
+      <label for="street" id="streetLabel"></label>
+      <input id="street" type="search" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" role="combobox" aria-expanded="false" aria-controls="results">
+      <div id="results" role="listbox" hidden></div>
+      <div id="zoneInfo" aria-live="polite"></div>
     </div>
-  </div>
+      </div>
 </header>
 <main class="wrap">
   <section class="card hero" aria-labelledby="nextTitle">
