@@ -1,1 +1,63 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17613a"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><title>Ottobrunner Abfallkalender</title><style>*{box-sizing:border-box}body{margin:0;font:16px system-ui,sans-serif;color:#1c3025;background:#f5f9f5}header{background:#17613a;color:white;padding:24px 16px 36px}header>div,main{max-width:860px;margin:auto}h1{margin:0;font-size:clamp(1.6rem,5vw,2.3rem)}main{padding:0 14px 35px;margin-top:-17px}.card{background:white;border-radius:16px;padding:18px;margin:13px 0;box-shadow:0 4px 18px #163f2115}h2{font-size:1.22rem;margin:0 0 12px}.controls{display:flex;flex-wrap:wrap;gap:12px;margin-top:17px}.controls label{flex:1;min-width:125px;display:grid;gap:5px}select,button{font:inherit;border:1px solid #a4c9b2;border-radius:9px;padding:10px;background:white;color:#163e27}button{cursor:pointer}button:disabled{opacity:.5}button:focus-visible,select:focus-visible{outline:3px solid orange}.month{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:10px}.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.cell{border:1px solid #e4eae4;border-radius:6px;padding:4px;min-height:62px;font-size:.83rem;overflow-wrap:anywhere}.dow{text-align:center;color:#52665b;font-size:.8rem}.badge{display:inline-block;padding:3px 6px;border-radius:6px;margin:2px;font-size:.8rem}.cell .badge{display:block;font-size:.62rem;margin:2px 0}.rest{background:#e2e5e9;color:#263544}.bio{background:#f2e0cc;color:#633b17}.paper{background:#dbeafe;color:#194c90}.yellow{background:#fff1a4;color:#654900}.row{padding:10px 0;border-bottom:1px solid #e5eee6}.actions{display:flex;flex-wrap:wrap;gap:8px}.muted{color:#607568}footer{max-width:860px;margin:auto;padding:0 14px 25px;color:#566a5c;font-size:.8rem}@media(max-width:420px){.card{padding:12px}.cell{min-height:56px;font-size:.73rem}.cell .badge{font-size:.58rem}}</style></head><body><header><div><h1 id="title"></h1><p id="sub"></p><div class="controls"><label><span id="language"></span><select id="lang"><option value="de">Deutsch</option><option value="en">English</option><option value="ml">മലയാളം</option></select></label><label><span id="zoneLabel"></span><select id="zone"></select></label></div></div></header><main><section class="card"><h2 id="nextTitle"></h2><div id="next"></div></section><section class="card"><h2 id="calTitle"></h2><div class="month"><button type="button" id="prev">‹</button><strong id="month"></strong><button type="button" id="forward">›</button></div><div class="grid" id="grid"></div></section><section class="card"><h2 id="datesTitle"></h2><div id="dates"></div></section><section class="card"><h2 id="remTitle"></h2><p id="remDesc"></p><div class="actions"><button type="button" id="ics"></button><button type="button" id="alert"></button></div><p id="status" aria-live="polite"></p></section></main><footer id="foot"></footer><script src="./app.js"></script></body></html>
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ottobrunner Abfallkalender</title>
+<meta name="theme-color" content="#14563a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Abfall">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1 id="title"></h1>
+    <p id="sub"></p>
+    <div class="controls">
+      <label><span id="language"></span>
+        <select id="lang"><option value="de">Deutsch</option><option value="en">English</option><option value="ml">മലയാളം</option></select>
+      </label>
+      <label><span id="zoneLabel"></span><select id="zone"></select></label>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card hero" aria-labelledby="nextTitle">
+    <h2 id="nextTitle"></h2>
+    <div id="next"></div>
+  </section>
+  <p class="card hint" id="install" hidden></p>
+  <section class="card" aria-labelledby="calTitle">
+    <h2 id="calTitle"></h2>
+    <div class="month">
+      <button type="button" id="prev" aria-label="Previous month">‹</button>
+      <strong id="month"></strong>
+      <button type="button" id="forward" aria-label="Next month">›</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+  <section class="card" aria-labelledby="datesTitle">
+    <h2 id="datesTitle"></h2>
+    <div id="dates"></div>
+  </section>
+  <section class="card" aria-labelledby="remTitle">
+    <h2 id="remTitle"></h2>
+    <p id="remDesc" class="muted"></p>
+    <div class="actions">
+      <a id="ics" class="btn primary"></a>
+      <button type="button" id="alert" class="btn"></button>
+    </div>
+    <p id="status" aria-live="polite"></p>
+  </section>
+</main>
+<footer class="wrap" id="foot"></footer>
+<script src="app.js"></script>
+</body>
+</html>
