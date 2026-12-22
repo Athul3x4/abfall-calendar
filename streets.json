@@ -1,0 +1,835 @@
+[
+ {
+  "name": "Ada-Lovelace-Str.",
+  "zone": "4"
+ },
+ {
+  "name": "Adalbert-Stifter-Str.",
+  "zone": "1"
+ },
+ {
+  "name": "Ahornstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Akazienweg",
+  "zone": "7"
+ },
+ {
+  "name": "Albert-Schweitzer-Str.",
+  "zone": "4"
+ },
+ {
+  "name": "Albertus-Magnus-Weg",
+  "zone": "4"
+ },
+ {
+  "name": "Albrecht-Dürer-Str.",
+  "zone": "9"
+ },
+ {
+  "name": "Almenrauschstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Alpenrosenstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Alte Landstr.",
+  "zone": "3"
+ },
+ {
+  "name": "Am Bogen",
+  "zone": "2"
+ },
+ {
+  "name": "Am Brunneck",
+  "zone": "9"
+ },
+ {
+  "name": "Amperweg",
+  "zone": "8"
+ },
+ {
+  "name": "Amselweg",
+  "zone": "4"
+ },
+ {
+  "name": "An der Ottosäule",
+  "zone": "10"
+ },
+ {
+  "name": "Anton-Günther-Str.",
+  "zone": "1"
+ },
+ {
+  "name": "Anton-Ripfel-Weg",
+  "zone": "2"
+ },
+ {
+  "name": "Anzengruberstr.",
+  "zone": "9"
+ },
+ {
+  "name": "Arnikaweg",
+  "zone": "8"
+ },
+ {
+  "name": "Aurikelstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Aventinusweg",
+  "zone": "2"
+ },
+ {
+  "name": "Bahnhofplatz",
+  "zone": "5"
+ },
+ {
+  "name": "Bahnhofstr.",
+  "zone": "6"
+ },
+ {
+  "name": "Beethovenstr.",
+  "zone": "2"
+ },
+ {
+  "name": "Beiserstr.",
+  "zone": "6"
+ },
+ {
+  "name": "Benzstr.",
+  "zone": "3"
+ },
+ {
+  "name": "Bergstr.",
+  "zone": "10"
+ },
+ {
+  "name": "Bozaunweg",
+  "zone": "3"
+ },
+ {
+  "name": "Bozenerstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Brennerstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Brucknerstr.",
+  "zone": "2"
+ },
+ {
+  "name": "Bunsenweg",
+  "zone": "4"
+ },
+ {
+  "name": "Bürgermeister-Wild-Str.",
+  "zone": "6"
+ },
+ {
+  "name": "Burgmaierstr.",
+  "zone": "3"
+ },
+ {
+  "name": "Caroline-Herschel-Str.",
+  "zone": "4"
+ },
+ {
+  "name": "Christa-McAuliffe-Str.",
+  "zone": "4"
+ },
+ {
+  "name": "Clemens-Schöps-Str.",
+  "zone": "3"
+ },
+ {
+  "name": "Cramer-Klett-Str.",
+  "zone": "9"
+ },
+ {
+  "name": "Daimlerstr.",
+  "zone": "3"
+ },
+ {
+  "name": "Defreggerstr.",
+  "zone": "9"
+ },
+ {
+  "name": "Dianastr.",
+  "zone": "2"
+ },
+ {
+  "name": "Dr.-Klaus-Kopfermann-Weg",
+  "zone": "10"
+ },
+ {
+  "name": "Dr.-Otto-Bößner-Weg",
+  "zone": "3"
+ },
+ {
+  "name": "Drosselstr.",
+  "zone": "4"
+ },
+ {
+  "name": "Dunantstr.",
+  "zone": "4"
+ },
+ {
+  "name": "Edelweißstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Egerweg",
+  "zone": "8"
+ },
+ {
+  "name": "Eibenstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Eichendorffstr.",
+  "zone": "10"
+ },
+ {
+  "name": "Einsteinstr.",
+  "zone": "4",
+  "note": "No. 1–16, north of Robert-Koch-Str."
+ },
+ {
+  "name": "Einsteinstr.",
+  "zone": "10",
+  "note": "No. 15–23, south of Robert-Koch-Str."
+ },
+ {
+  "name": "Elbeweg",
+  "zone": "8"
+ },
+ {
+  "name": "Enzianstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Erlenstr.",
+  "zone": "9"
+ },
+ {
+  "name": "Eschenweg",
+  "zone": "8"
+ },
+ {
+  "name": "Etschweg",
+  "zone": "7"
+ },
+ {
+  "name": "Eulenweg",
+  "zone": "4"
+ },
+ {
+  "name": "Falkenstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Farnweg",
+  "zone": "8"
+ },
+ {
+  "name": "Feldstr.",
+  "zone": "3"
+ },
+ {
+  "name": "Fennbergweg",
+  "zone": "2"
+ },
+ {
+  "name": "Finkenstr.",
+  "zone": "4"
+ },
+ {
+  "name": "Finsinger Feld",
+  "zone": "3"
+ },
+ {
+  "name": "Fliederweg",
+  "zone": "7"
+ },
+ {
+  "name": "Franz-Liszt-Str.",
+  "zone": "6"
+ },
+ {
+  "name": "Friedenstr.",
+  "zone": "6"
+ },
+ {
+  "name": "Friedrich-Ebert-Platz",
+  "zone": "10"
+ },
+ {
+  "name": "Friedrich-Ebert-Str.",
+  "zone": "3"
+ },
+ {
+  "name": "Friedrich-Rückert-Str.",
+  "zone": "1"
+ },
+ {
+  "name": "Ganghoferstr.",
+  "zone": "2"
+ },
+ {
+  "name": "Gartenstr.",
+  "zone": "2",
+  "note": "from No. 11 / 24"
+ },
+ {
+  "name": "Gartenstr.",
+  "zone": "6",
+  "note": "up to No. 9 / 22"
+ },
+ {
+  "name": "Georg-Kerschensteiner-Str.",
+  "zone": "10"
+ },
+ {
+  "name": "Ginsterweg",
+  "zone": "8"
+ },
+ {
+  "name": "Goethestr.",
+  "zone": "1"
+ },
+ {
+  "name": "Gottfried-Keller-Str.",
+  "zone": "1"
+ },
+ {
+  "name": "Grasmückenstr.",
+  "zone": "4"
+ },
+ {
+  "name": "Grasweg",
+  "zone": "3"
+ },
+ {
+  "name": "Grillparzerstr.",
+  "zone": "5"
+ },
+ {
+  "name": "Gustav-Freytag-Str.",
+  "zone": "1"
+ },
+ {
+  "name": "Gutenbergstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Habichtweg",
+  "zone": "4"
+ },
+ {
+  "name": "Haidgraben",
+  "zone": "3",
+  "note": "No. 1–23, excluding 12–16a"
+ },
+ {
+  "name": "Haidgraben",
+  "zone": "7",
+  "note": "No. 25–37, including 12–16a"
+ },
+ {
+  "name": "Haidgraben",
+  "zone": "8",
+  "note": "No. 49–121"
+ },
+ {
+  "name": "Händelstr.",
+  "zone": "2"
+ },
+ {
+  "name": "Hans-Kreß-Str.",
+  "zone": "3"
+ },
+ {
+  "name": "Hans-Sachs-Str.",
+  "zone": "1"
+ },
+ {
+  "name": "Hans-Watzlik-Str.",
+  "zone": "1"
+ },
+ {
+  "name": "Haselweg",
+  "zone": "8"
+ },
+ {
+  "name": "Haydnstr.",
+  "zone": "2"
+ },
+ {
+  "name": "Hermann-Löns-Str.",
+  "zone": "1"
+ },
+ {
+  "name": "Hildegard-v.-Bingen-Str.",
+  "zone": "4"
+ },
+ {
+  "name": "Hirtenstr.",
+  "zone": "6"
+ },
+ {
+  "name": "Hochackerstr.",
+  "zone": "10"
+ },
+ {
+  "name": "Hohenbrunner Str.",
+  "zone": "10"
+ },
+ {
+  "name": "Holunderweg",
+  "zone": "8"
+ },
+ {
+  "name": "Hubertusstr.",
+  "zone": "2"
+ },
+ {
+  "name": "Innweg",
+  "zone": "8"
+ },
+ {
+  "name": "Isarweg",
+  "zone": "8"
+ },
+ {
+  "name": "Jagdstr.",
+  "zone": "10"
+ },
+ {
+  "name": "Jägerstr.",
+  "zone": "10",
+  "note": "south end"
+ },
+ {
+  "name": "Jägerweg",
+  "zone": "3"
+ },
+ {
+  "name": "Jahnstr.",
+  "zone": "6"
+ },
+ {
+  "name": "Johann-Sebastian-Bach-Str.",
+  "zone": "2"
+ },
+ {
+  "name": "Johann-Strauß-Str.",
+  "zone": "6"
+ },
+ {
+  "name": "Josef-Seliger-Str.",
+  "zone": "5"
+ },
+ {
+  "name": "Kantstr.",
+  "zone": "1"
+ },
+ {
+  "name": "Karl-Birzer-Str.",
+  "zone": "10"
+ },
+ {
+  "name": "Karl-Stieler-Str.",
+  "zone": "5"
+ },
+ {
+  "name": "Karl-Valentin-Weg",
+  "zone": "5"
+ },
+ {
+  "name": "Kastanienweg",
+  "zone": "7"
+ },
+ {
+  "name": "Kaulbachstr.",
+  "zone": "1"
+ },
+ {
+  "name": "Käuzchenweg",
+  "zone": "4"
+ },
+ {
+  "name": "Kiefernweg",
+  "zone": "7"
+ },
+ {
+  "name": "Kleiststr.",
+  "zone": "1"
+ },
+ {
+  "name": "Kobellweg",
+  "zone": "1"
+ },
+ {
+  "name": "Kreckeweg",
+  "zone": "4"
+ },
+ {
+  "name": "Latschenweg",
+  "zone": "7"
+ },
+ {
+  "name": "Laurinweg",
+  "zone": "2"
+ },
+ {
+  "name": "Leharweg",
+  "zone": "2"
+ },
+ {
+  "name": "Leipnitzstr.",
+  "zone": "4"
+ },
+ {
+  "name": "Leitzachweg",
+  "zone": "8"
+ },
+ {
+  "name": "Lena-Christ-Str.",
+  "zone": "9"
+ },
+ {
+  "name": "Lenbachallee",
+  "zone": "1"
+ },
+ {
+  "name": "Lersnerstr.",
+  "zone": "6"
+ },
+ {
+  "name": "Liebigweg",
+  "zone": "10"
+ },
+ {
+  "name": "Lindenstr.",
+  "zone": "7"
+ },
+ {
+  "name": "Lise-Meitner-Str.",
+  "zone": "4"
+ },
+ {
+  "name": "Ludwig-Thoma-Str.",
+  "zone": "5"
+ },
+ {
+  "name": "Mangfallweg",
+  "zone": "8"
+ },
+ {
+  "name": "Margreider Platz",
+  "zone": "2"
+ },
+ {
+  "name": "Maria-Merian-Str.",
+  "zone": "4"
+ },
+ {
+  "name": "Maria-Schreiner-Weg",
+  "zone": "6"
+ },
+ {
+  "name": "Marie-Curie-Str.",
+  "zone": "4"
+ },
+ {
+  "name": "Martin-Auer-Str.",
+  "zone": "6"
+ },
+ {
+  "name": "Masurenweg",
+  "zone": "8"
+ },
+ {
+  "name": "Max-Reger-Str.",
+  "zone": "6"
+ },
+ {
+  "name": "Meisenstr.",
+  "zone": "4"
+ },
+ {
+  "name": "Memelweg",
+  "zone": "8"
+ },
+ {
+  "name": "Meraner Str.",
+  "zone": "7"
+ },
+ {
+  "name": "Mozartstr.",
+  "zone": "5"
+ },
+ {
+  "name": "Nauplia-Allee",
+  "zone": "2"
+ },
+ {
+  "name": "Neisseweg",
+  "zone": "8"
+ },
+ {
+  "name": "Nimrodstr.",
+  "zone": "10"
+ },
+ {
+  "name": "Nußbaumweg",
+  "zone": "4"
+ },
+ {
+  "name": "Oderweg",
+  "zone": "8"
+ },
+ {
+  "name": "Osserweg",
+  "zone": "8"
+ },
+ {
+  "name": "Ostpreußenstr.",
+  "zone": "8"
+ },
+ {
+  "name": "Ottostr.",
+  "zone": "10"
+ },
+ {
+  "name": "Pestalozzistr.",
+  "zone": "2"
+ },
+ {
+  "name": "Pettenkoferweg",
+  "zone": "4"
+ },
+ {
+  "name": "Pommernstr.",
+  "zone": "8"
+ },
+ {
+  "name": "Prinz-Otto-Str.",
+  "zone": "3"
+ },
+ {
+  "name": "Promenadestr.",
+  "zone": "6"
+ },
+ {
+  "name": "Putzbrunner Str.",
+  "zone": "9"
+ },
+ {
+  "name": "Rabenweg",
+  "zone": "4"
+ },
+ {
+  "name": "Ranhazweg",
+  "zone": "8"
+ },
+ {
+  "name": "Rathausplatz",
+  "zone": "2"
+ },
+ {
+  "name": "Rathausstr.",
+  "zone": "2"
+ },
+ {
+  "name": "Rembrandtstr.",
+  "zone": "1"
+ },
+ {
+  "name": "Resselweg",
+  "zone": "3"
+ },
+ {
+  "name": "Ricarda-Huch-Weg",
+  "zone": "5"
+ },
+ {
+  "name": "Richard-Wagner-Str.",
+  "zone": "2"
+ },
+ {
+  "name": "Riemenschneiderstr.",
+  "zone": "1"
+ },
+ {
+  "name": "Ringelnatzweg",
+  "zone": "6"
+ },
+ {
+  "name": "Robert-Hetz-Weg",
+  "zone": "9"
+ },
+ {
+  "name": "Robert-Koch-Str.",
+  "zone": "10",
+  "note": "built-up area"
+ },
+ {
+  "name": "Röntgenstr.",
+  "zone": "10"
+ },
+ {
+  "name": "Roseggerstr.",
+  "zone": "5"
+ },
+ {
+  "name": "Rosenheimer Landstr.",
+  "zone": "9"
+ },
+ {
+  "name": "Rotdornweg",
+  "zone": "7"
+ },
+ {
+  "name": "Rotkehlchenweg",
+  "zone": "4"
+ },
+ {
+  "name": "Rubensstr.",
+  "zone": "1"
+ },
+ {
+  "name": "Salbeiweg",
+  "zone": "8"
+ },
+ {
+  "name": "Sauerbruchweg",
+  "zone": "4"
+ },
+ {
+  "name": "Schillerstr.",
+  "zone": "1"
+ },
+ {
+  "name": "Schlernweg",
+  "zone": "2"
+ },
+ {
+  "name": "Schützenstr.",
+  "zone": "10"
+ },
+ {
+  "name": "Schwalbenstr.",
+  "zone": "4"
+ },
+ {
+  "name": "Sebastian-Pöttinger-Weg",
+  "zone": "3"
+ },
+ {
+  "name": "Seebauerstr.",
+  "zone": "10"
+ },
+ {
+  "name": "Siemensstr.",
+  "zone": "3"
+ },
+ {
+  "name": "Spatzenweg",
+  "zone": "4"
+ },
+ {
+  "name": "Spitzwegstr.",
+  "zone": "9"
+ },
+ {
+  "name": "Starenweg",
+  "zone": "4"
+ },
+ {
+  "name": "Sudetenstr.",
+  "zone": "8"
+ },
+ {
+  "name": "Theodor-Körner-Str.",
+  "zone": "1"
+ },
+ {
+  "name": "Uhlandstr.",
+  "zone": "5"
+ },
+ {
+  "name": "Ulmenstr.",
+  "zone": "3"
+ },
+ {
+  "name": "Unter den Lauben",
+  "zone": "2"
+ },
+ {
+  "name": "Unterhachinger Str.",
+  "zone": "3"
+ },
+ {
+  "name": "Valierweg",
+  "zone": "4"
+ },
+ {
+  "name": "Van-Gogh-Str.",
+  "zone": "1"
+ },
+ {
+  "name": "Virchowstr.",
+  "zone": "4"
+ },
+ {
+  "name": "Von-Gluck-Str.",
+  "zone": "6"
+ },
+ {
+  "name": "Wacholderweg",
+  "zone": "7"
+ },
+ {
+  "name": "Waldhornstr.",
+  "zone": "10"
+ },
+ {
+  "name": "Waldschmittstr.",
+  "zone": "10"
+ },
+ {
+  "name": "Waldstr.",
+  "zone": "9"
+ },
+ {
+  "name": "Wilhelm-Busch-Str.",
+  "zone": "2"
+ },
+ {
+  "name": "Wolf-Ferrari-Weg",
+  "zone": "2"
+ },
+ {
+  "name": "Würmweg",
+  "zone": "8"
+ },
+ {
+  "name": "Zaunkönigstr.",
+  "zone": "4"
+ },
+ {
+  "name": "Zeisigstr.",
+  "zone": "4"
+ },
+ {
+  "name": "Zirbelweg",
+  "zone": "8"
+ }
+]

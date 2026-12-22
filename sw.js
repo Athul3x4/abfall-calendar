@@ -1,5 +1,5 @@
-const CACHE = 'abfall-aakri-v8';
-const FILES = ['./', './index.html', './style.css', './app.js', './zones.json', './manifest.webmanifest',
+const CACHE = 'abfall-aakri-v9';
+const FILES = ['./', './index.html', './style.css', './app.js', './zones.json', './streets.json', './manifest.webmanifest',
   './icon.svg', './icons/apple-touch-icon.png', './icons/icon-192.png',
   ...Array.from({length: 10}, (_, i) => `./ics/zone-${i + 1}.ics`)];
 

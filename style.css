@@ -8,10 +8,19 @@ body{margin:0;font:16px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-ser
 header{background:linear-gradient(150deg,var(--brand2),var(--brand) 70%);color:#fff;padding:calc(env(safe-area-inset-top) + 20px) 0 58px;border-radius:0 0 28px 28px}
 h1{margin:0;font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
 header p{margin:4px 0 16px;opacity:.82;font-size:.9rem}
-.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.controls{display:grid;margin-top:10px}
 .controls label{display:grid;gap:4px;font-size:.75rem;opacity:.95;min-width:0}
 select{font:inherit;width:100%;min-height:44px;padding:0 12px;border:1px solid #ffffff40;border-radius:12px;background:#ffffff1f;color:#fff}
 option{color:#14251b;background:#fff}
+.street{position:relative}
+.street label{display:block;font-size:.75rem;margin-bottom:4px}
+.street input{font:inherit;width:100%;min-height:48px;padding:0 14px;border:0;border-radius:12px;background:#fff;color:#14251b;-webkit-appearance:none;appearance:none}
+#results{position:absolute;z-index:10;left:0;right:0;top:74px;max-height:min(320px,45vh);overflow-y:auto;overscroll-behavior:contain;background:var(--card);color:var(--text);border-radius:12px;box-shadow:0 12px 32px #0006}
+#results button{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;min-height:48px;padding:8px 14px;border:0;border-top:1px solid var(--line);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+#results small{display:block;color:var(--muted)}
+#results b{font-size:.8rem;white-space:nowrap}
+#results p{margin:0;padding:14px;color:var(--muted)}
+#zoneInfo{font-size:.85rem;margin-top:6px}
 main.wrap{margin-top:-40px}
 .card{background:var(--card);border-radius:20px;padding:18px;margin:0 0 14px;box-shadow:0 1px 2px #0000000d,0 8px 24px #0f2e1d14}
 h2{margin:0 0 12px;font-size:1.05rem}

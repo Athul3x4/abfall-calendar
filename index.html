@@ -19,11 +19,16 @@
   <div class="wrap">
     <h1 id="title"></h1>
     <p id="sub"></p>
+    <div class="street">
+      <label for="street" id="streetLabel"></label>
+      <input id="street" type="search" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" role="combobox" aria-expanded="false" aria-controls="results">
+      <div id="results" role="listbox" hidden></div>
+      <div id="zoneInfo" aria-live="polite"></div>
+    </div>
     <div class="controls">
       <label><span id="language"></span>
         <select id="lang"><option value="de">Deutsch</option><option value="en">English</option><option value="ml">മലയാളം</option></select>
       </label>
-      <label><span id="zoneLabel"></span><select id="zone"></select></label>
     </div>
   </div>
 </header>
